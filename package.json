@@ -1,0 +1,22 @@
+{
+  "name": "postgres-admin-lite",
+  "version": "1.0.0",
+  "description": "Web admin panel untuk PostgreSQL, terinspirasi dari phpMyAdmin.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "postgres",
+    "postgresql",
+    "admin",
+    "database"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
